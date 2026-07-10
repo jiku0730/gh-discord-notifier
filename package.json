@@ -36,7 +36,7 @@
     "format": "prettier --write \"src/**/*.ts\" \"*.{json,mjs}\" --no-error-on-unmatched-pattern",
     "format:check": "prettier --check \"src/**/*.ts\" \"*.{json,mjs}\" --no-error-on-unmatched-pattern",
     "lint": "eslint .",
-	"typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

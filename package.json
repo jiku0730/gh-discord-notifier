@@ -1,0 +1,37 @@
+{
+  "name": "gh-discord-notifier",
+  "version": "0.1.0",
+  "description": "GitHub repo activity to Discord, in one place — event firehose + AI summary.",
+  "keywords": [
+    "github",
+    "discord",
+    "notifications",
+    "discord-webhook",
+    "github-events"
+  ],
+  "homepage": "https://github.com/jiku0730/gh-discord-notifier#readme",
+  "bugs": {
+    "url": "https://github.com/jiku0730/gh-discord-notifier/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jiku0730/gh-discord-notifier.git"
+  },
+  "license": "MIT",
+  "author": "jiku0730 <github@jiku.jp> (https://github.com/jiku0730)",
+  "type": "module",
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=24"
+  },
+  "bin": {
+    "gh-discord-notifier": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}

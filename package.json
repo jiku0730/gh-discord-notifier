@@ -38,6 +38,6 @@
     "@eslint/js": "^10.0.1",
     "@types/node": "^24.13.3",
     "eslint": "^10.6.0",
-    "typescript": "^7.0.2"
+    "typescript": "^6.0.3"
   }
 }
